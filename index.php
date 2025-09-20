@@ -8,6 +8,7 @@ $products = [
 ];
 
 
+
 // ======== Part 2: Form Handling & Validation ========
 $errors = [];
 $submittedData = [];
